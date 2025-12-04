@@ -11,7 +11,7 @@ namespace lab10dz
             return 52;
         }*/
 
-        static async Task<List<Student>> LoadStudentsAsync()
+        /*static async Task<List<Student>> LoadStudentsAsync()
         {
             Console.WriteLine("Загрузка списков...");
             await Task.Delay(2000);
@@ -24,12 +24,12 @@ namespace lab10dz
                 new Student { Name = "Леша", Age = 20, Group = "ЮСП-231" },
                 new Student { Name = "Дима", Age = 19, Group = "ИСП-241" }
             };
-        }
+        }*/
 
 
         static async Task Main(string[] args)
         {
-            List<IPerson> spisok = new List<IPerson>
+            /*List<IPerson> spisok = new List<IPerson>
             {
                 new Student { Name = "Вика", Age = 22, Group = "ЗСП-251" },
                 new Student { Name = "Маша", Age = 16, Group = "ЗСП-251" },
@@ -72,7 +72,7 @@ namespace lab10dz
             foreach (var i in sortName)
             {
                 Console.WriteLine(i.GetDescription());
-            }
+            }*/
 
             /*Console.WriteLine("Ждём данные...");
             int res = await GetDataAsync();
